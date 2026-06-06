@@ -10,6 +10,15 @@ It walks the same flow the Galaxy developer docs describe: discover the service,
 stage an input dataset, submit a workflow, poll the run, and read outputs and
 per-task logs.
 
+## Scope
+
+This project exists to **demonstrate the WES API** — it is not meant for
+production or user-facing applications.
+
+- For user-facing applications, use [Planemo](https://planemo.readthedocs.io/).
+- For production applications, build on the
+  [BioBlend](https://bioblend.readthedocs.io/) abstractions.
+
 ## Install
 
 Run it without installing using [uv](https://docs.astral.sh/uv/):

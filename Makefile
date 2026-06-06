@@ -6,7 +6,7 @@ SOURCE_DIR?=gxy_wes
 TEST_DIR?=tests
 DOCS_DIR?=docs
 PROJECT_NAME?=gxy-wes
-PROJECT_URL?=https://github.com/galaxyproject/$(PROJECT_NAME)
+PROJECT_URL?=https://github.com/jmchilton/$(PROJECT_NAME)
 
 .PHONY: clean clean-build clean-pyc clean-test setup-venv lint format mypy test coverage docs open-docs dist help
 

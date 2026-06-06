@@ -16,6 +16,13 @@ examples and quick interactive exploration of a Galaxy WES endpoint.
    Usage <usage>
    CLI <cli>
 
+.. toctree::
+   :maxdepth: 2
+   :caption: Development
+   :hidden:
+
+   Developing <developing>
+
 Quick start
 -----------
 
