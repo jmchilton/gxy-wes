@@ -52,6 +52,7 @@ mypy = [
     "types-requests",
 ]
 test = [
+    "coverage",
     "pytest",
     {include-group = "dev"},
 ]
@@ -63,6 +64,10 @@ docs = [
     "myst-parser",
     "sphinx-argparse",
     "pydata-sphinx-theme",
+]
+build = [
+    "build",
+    "twine",
 ]
 
 [tool.uv]

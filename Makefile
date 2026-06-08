@@ -57,13 +57,13 @@ coverage: ## check code coverage
 	uv run --group test coverage html
 
 docs: ## generate Sphinx HTML documentation
-	$(IN_VENV) $(MAKE) -C $(DOCS_DIR) clean
-	$(IN_VENV) $(MAKE) -C $(DOCS_DIR) html
+	uv run --group docs $(MAKE) -C $(DOCS_DIR) clean
+	uv run --group docs $(MAKE) -C $(DOCS_DIR) html
 
 open-docs: docs ## generate docs and open in browser
 	open $(DOCS_DIR)/_build/html/index.html || xdg-open $(DOCS_DIR)/_build/html/index.html
 
 dist: clean ## build sdist and wheel
-	$(IN_VENV) python -m build
-	$(IN_VENV) twine check dist/*
+	uv run --group build python -m build
+	uv run --group build twine check dist/*
 	ls -l dist
