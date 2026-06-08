@@ -5,7 +5,7 @@ Designed to be run with ``uvx`` for examples and documentation, e.g.::
     uvx gxy-wes service-info --galaxy-url http://localhost:8080
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0.dev0"
 
 PROJECT_NAME = "gxy-wes"
 PROJECT_OWNER = "galaxyproject"
